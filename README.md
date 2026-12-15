@@ -1,107 +1,117 @@
+
 <h1 align="center">Hi, I'm Maria Eduarda 🌻</h1>
 
 <p align="center">
-💻 Software Developer in Training <br>
-📊 Passionate about Software Development, Data, and Digital Innovation <br>
-🩺 Systems Analysis & Development + Physiotherapy
+  <strong>Software Development • Data Analytics • Digital Innovation</strong>
+</p>
+
+<p align="center">
+  Systems Analysis & Development Student | Physiotherapy Academic Background
+</p>
+
+---
+
+## 💻 Technologies & Tools
+
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,nodejs,express&theme=dark" alt="Programming languages and frameworks"/>
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
+</p>
+
+**Development, Version Control & Deployment**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,githubactions,vite,netlify,vercel,figma&theme=dark" alt="Development tools"/>
+</p>
+
+**Data Analytics**
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logoColor=black"/>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a **Systems Analysis & Development** student with an academic background in **Physiotherapy**, passionate about building digital solutions that are functional, accessible, and impactful.
+<img align="right" width="180" src="https://media.giphy.com/media/mcsPU3SkKrYDdW3aAU/giphy.gif" alt="Cat working on a computer"/>
 
-I enjoy transforming ideas into real applications, learning through hands-on projects, and continuously improving my skills in **software development** and **data**.
+I'm a Systems Analysis & Development student with an academic background in Physiotherapy and a strong interest in technology and innovation.
 
-Here you'll find academic projects, personal challenges, and everything I'm building throughout my journey in technology.
+My focus areas include:
 
----
+- Full Stack Development
+- Data Analytics
+- REST API Integration
+- Web Accessibility
+- Responsive Web Applications
+- Continuous Learning
 
-## 🌱 Current Focus
+I enjoy transforming ideas into functional, accessible, and meaningful digital solutions.
 
-- 💻 Full Stack Development
-- 📱 Mobile Development with React Native
-- 📊 Data
-- ⚛️ Learning React
-- 🚀 Building projects to strengthen my portfolio
-
----
-
-# 🚀 Featured Projects
-
-### 🎂 Digital Birthday Card
-Interactive front-end project built with **HTML, CSS, and JavaScript**, focused on DOM manipulation, animations, and responsive design.
-
-🔗 **Live Demo:** https://mariaedu-dev.github.io/digital-birthday-card/
+<br clear="all"/>
 
 ---
 
-### 🐶 Dog App – API Consumption
-Mobile-first web application that consumes external APIs to generate random dog images and locate nearby pet shops using geolocation and Google Maps.
+## 🚀 Featured Projects
 
-**Technologies:** HTML • CSS • JavaScript • APIs
+### Cardnuv — Accessible Digital Cards
 
-🔗 **Live Demo:** https://dog-app-pwa.netlify.app/
+Web application for creating, customizing, and sharing digital greeting cards, focused on accessibility, responsiveness, and user experience.
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,vite,git,github&theme=dark" alt="Cardnuv technologies"/>
+</p>
 
-### 🩺 FisioApp
-Progressive Web Application (PWA) developed to manage physiotherapy procedures through a responsive and intuitive interface.
+**Deployment:** GitHub Pages
 
-Built as a full stack project using **Node.js**, **MongoDB Atlas**, and modern web technologies.
+🔗 [Explore Application](https://mariaedu-dev.github.io/Cardnuv/)
 
-**Technologies:** Node.js • MongoDB • JavaScript • HTML • CSS
+### PetCare — Pet Care Management Platform
 
-🔗 **Live Demo:** https://physio-front.netlify.app/
+Progressive Web Application designed to simplify pet care management through an intuitive, responsive, and accessible interface.
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,netlify&theme=dark" alt="PetCare technologies"/>
+</p>
 
-## 💻 Tech Stack
+**Additional Technologies:** PWA · REST APIs
 
-### 🎨 Frontend
-- HTML
-- CSS
-- JavaScript
-- React
-- React Native
-
-### ⚙️ Backend
-- Node.js
-- Express.js
-- Python
-
-### 🗄️ Databases
-- MySQL
-- MongoDB
-
-### 🛠️ Tools
-- Git
-- GitHub
-- VS Code
-- Figma
-- Trello
-- Canva
+🔗 [Explore Application](https://petcare-connect82027.netlify.app/)
 
 ---
 
-## 📌 What You'll Find Here
+## 📚 Currently Learning
 
-- 📚 Academic projects
-- 💡 Personal projects
-- 🧪 Experiments and practical studies
-- 🚀 Continuous learning and portfolio development
+- Full Stack Development
+- React & React Native
+- Data Analytics
+- Software Architecture & Best Practices
 
 ---
 
 ## 🌐 Let's Connect
 
-📫 **Email:** <a href="mailto:vilarim051@gmail.com">vilarim051@gmail.com</a>
-
-💼 **LinkedIn:** https://www.linkedin.com/in/maduvilarim-88580435a
-
-🌎 **Portfolio:** *(Coming Soon)*
+<p>
+  <a href="https://www.linkedin.com/in/maduvilarim-88580435a">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:vilarim051@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-⭐ *Turning ideas into digital solutions through software development and continuous learning.*
+<p align="center">
+  <em>Turning ideas into meaningful digital solutions. 🌻</em>
+</p>
