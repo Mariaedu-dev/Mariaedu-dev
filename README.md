@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Maria Eduarda 🌻</h1>
 
 <p align="center">
-  <strong>Software Development • Data Analytics • Digital Innovation</strong>
+  <strong>Software Development • Data Analytics</strong>
 </p>
 
 <p align="center">
